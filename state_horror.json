@@ -856,5 +856,11 @@
     "url": "/movies/k-pop-the-debut",
     "booking_open": false,
     "genre": "Musical"
+  },
+  "monster-mia": {
+    "title": "Monster Mia",
+    "url": "/movies/monster-mia",
+    "booking_open": false,
+    "genre": "Animation"
   }
 }
