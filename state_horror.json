@@ -236,7 +236,7 @@
   "violent-night-2": {
     "title": "Violent Night 2",
     "url": "/movies/violent-night-2",
-    "booking_open": false,
+    "booking_open": true,
     "genre": "Action"
   },
   "avengers-doomsday": {
@@ -494,7 +494,7 @@
   "maserati-the-brothers": {
     "title": "Maserati: The Brothers",
     "url": "/movies/maserati-the-brothers",
-    "booking_open": false,
+    "booking_open": true,
     "genre": "Sports"
   },
   "bts-world-tour-arirang-in-kaohsiung-live-viewin": {
@@ -818,7 +818,7 @@
   "spider-man-brand-new-brand-new-day": {
     "title": "Spider-Man: (Brand New) Brand New Day",
     "url": "/movies/spider-man-brand-new-brand-new-day",
-    "booking_open": false,
+    "booking_open": true,
     "genre": "Action"
   },
   "the-beekeeper-2": {
@@ -866,7 +866,7 @@
   "travellers-hell-arabic": {
     "title": "Traveller's Hell",
     "url": "/movies/travellers-hell-arabic",
-    "booking_open": false,
+    "booking_open": true,
     "genre": "Thriller"
   }
 }
