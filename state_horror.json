@@ -868,5 +868,17 @@
     "url": "/movies/travellers-hell-arabic",
     "booking_open": true,
     "genre": "Thriller"
+  },
+  "the-odyssey-re-release": {
+    "title": "The Odyssey (Re-Release)",
+    "url": "/movies/the-odyssey-re-release",
+    "booking_open": false,
+    "genre": "Adventure"
+  },
+  "moana-arabic": {
+    "title": "Moana",
+    "url": "/movies/moana-arabic",
+    "booking_open": false,
+    "genre": "Action"
   }
 }
