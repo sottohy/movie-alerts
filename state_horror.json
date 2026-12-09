@@ -872,7 +872,7 @@
   "the-odyssey-re-release": {
     "title": "The Odyssey (Re-Release)",
     "url": "/movies/the-odyssey-re-release",
-    "booking_open": false,
+    "booking_open": true,
     "genre": "Adventure"
   },
   "moana-arabic": {
@@ -884,7 +884,7 @@
   "above-the-below": {
     "title": "Above the Below",
     "url": "/movies/above-the-below",
-    "booking_open": false,
+    "booking_open": true,
     "genre": "Sci-fi"
   },
   "jumbo": {
@@ -892,5 +892,11 @@
     "url": "/movies/jumbo",
     "booking_open": false,
     "genre": "Animation"
+  },
+  "grin": {
+    "title": "Grin",
+    "url": "/movies/grin",
+    "booking_open": true,
+    "genre": "Horror"
   }
 }
