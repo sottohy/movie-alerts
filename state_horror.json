@@ -770,13 +770,13 @@
   "dune-part-one-re-release": {
     "title": "Dune: Part One (Re-Release)",
     "url": "/movies/dune-part-one-re-release",
-    "booking_open": false,
+    "booking_open": true,
     "genre": "Adventure"
   },
   "dune-part-two-re-release": {
     "title": "Dune: Part Two (Re-Release)",
     "url": "/movies/dune-part-two-re-release",
-    "booking_open": false,
+    "booking_open": true,
     "genre": "Action"
   },
   "forgotten-island": {
@@ -890,13 +890,25 @@
   "jumbo": {
     "title": "Jumbo",
     "url": "/movies/jumbo",
-    "booking_open": false,
+    "booking_open": true,
     "genre": "Animation"
   },
   "grin": {
     "title": "Grin",
     "url": "/movies/grin",
     "booking_open": true,
+    "genre": "Horror"
+  },
+  "bury-the-devil": {
+    "title": "Bury The Devil",
+    "url": "/movies/bury-the-devil",
+    "booking_open": true,
+    "genre": "Horror"
+  },
+  "river": {
+    "title": "River",
+    "url": "/movies/river",
+    "booking_open": false,
     "genre": "Horror"
   }
 }
