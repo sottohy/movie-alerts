@@ -910,5 +910,11 @@
     "url": "/movies/river",
     "booking_open": false,
     "genre": "Horror"
+  },
+  "sonic-the-hedgehog-4": {
+    "title": "Sonic The Hedgehog 4",
+    "url": "/movies/sonic-the-hedgehog-4",
+    "booking_open": false,
+    "genre": "Action"
   }
 }
