@@ -916,5 +916,17 @@
     "url": "/movies/sonic-the-hedgehog-4",
     "booking_open": false,
     "genre": "Action"
+  },
+  "artificial": {
+    "title": "Artificial",
+    "url": "/movies/artificial",
+    "booking_open": false,
+    "genre": "Biographical"
+  },
+  "visitation": {
+    "title": "Visitation",
+    "url": "/movies/visitation",
+    "booking_open": false,
+    "genre": "Horror"
   }
 }
